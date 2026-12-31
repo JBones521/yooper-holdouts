@@ -6,7 +6,7 @@ Aliens are after Lake Superior. Hold Marquette.
 
 1. Tap **Get the app** above on your Android phone. It's a 27 MB file.
 2. Open the file when it has downloaded. If Android asks, allow your browser to install apps, then tap **Install**.
-3. Open **Yooper Holdouts** and hold the phone sideways. The first time, it gets the rest of the game (about 355 MB, so Wi-Fi is a good idea).
+3. Open **Yooper Holdouts** and hold the phone sideways. The first time, it gets the rest of the game (about 385 MB, so Wi-Fi is a good idea).
 
 After that, the app gets new versions by itself when you open it, and you can play without internet.
 

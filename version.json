@@ -1,6 +1,6 @@
 {
- "build": 29978102,
- "commit": "2fd7fac",
+ "build": 29978180,
+ "commit": "e8868c3",
  "app": "https://raw.githubusercontent.com/JBones521/yooper-holdouts/main/yooper-holdouts.apk",
  "files": {
   "29972523": [
@@ -41,9 +41,15 @@
     "part": true
    },
    {
-    "file": "update-29978102-for-29972523.pck",
-    "size": 2173912,
-    "sha256": "1867c8e1fc6db90d5dbc97395850459f10cebaceaf04d8b011e1930398c6739d"
+    "file": "game-29972523-7.pck",
+    "size": 28429080,
+    "sha256": "0360fa521a28dd7d8370108d0975dc46a4fcd8afa8cc14a6750356cf97af4f18",
+    "part": true
+   },
+   {
+    "file": "update-29978180-for-29972523.pck",
+    "size": 2374956,
+    "sha256": "c3279b74c940c27c6f0f17ecebda01a3e39b821b70c7dd59eaf5c0370697abf3"
    }
   ]
  }
